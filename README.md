@@ -1,1 +1,5 @@
 # lerna
+
+## License
+
+[MIT](LICENSE)
